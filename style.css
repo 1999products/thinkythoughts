@@ -1,0 +1,56 @@
+/* ThinkyThoughts' colours: the Rose Quartz to Apricot Blush fade from the
+   icon, white cards, and the app's blue for links. With a dark version. */
+:root {
+  --fade-top: #F7CAC9;
+  --fade-bottom: #FEAEA5;
+  --brand: #1C1C1E;
+  --card: #FFFFFF;
+  --text: #1C1C1E;
+  --muted: #6B6B70;
+  --link: #2563EB;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fade-top: #2A1C1F;
+    --fade-bottom: #1C1C1E;
+    --brand: #FEAEA5;
+    --card: #2C2C2E;
+    --text: #F4F5F0;
+    --muted: #A8A8AD;
+    --link: #6E9BFF;
+  }
+}
+* { box-sizing: border-box; }
+html { min-height: 100%; background: linear-gradient(var(--fade-top), var(--fade-bottom)) fixed; }
+body {
+  margin: 0;
+  color: var(--text);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  padding: 32px 16px 48px;
+}
+main { max-width: 640px; margin: 0 auto; }
+header { text-align: center; margin-bottom: 24px; }
+header img { width: 96px; height: 96px; border-radius: 22px; }
+.brand {
+  display: block;
+  margin-top: 8px;
+  color: var(--brand);
+  font-weight: 700;
+  font-size: 28px;
+  text-decoration: none;
+}
+.card {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 24px;
+  margin-bottom: 16px;
+}
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 24px 0 6px; }
+.card > h2:first-child { margin-top: 0; }
+p, ul { margin: 0 0 12px; }
+li { margin-bottom: 4px; }
+.muted { color: var(--muted); font-size: 15px; }
+a { color: var(--link); font-weight: 600; }
+nav { text-align: center; font-size: 15px; }
+nav a { color: var(--brand); margin: 0 10px; }
